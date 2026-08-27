@@ -6,8 +6,10 @@ The goal of this repository is to provide a shared, continuously evolving refere
 
 ## Contents
 
-- [Knowledge Base for Data Science OSS](#knowledge-base-for-data-science-oss)
-  - [Contents](#contents)
+- [Knowledge Base contents](docs/index.md)
+- [Automation](scripts)
+
+In this README:
   - [What belongs here](#what-belongs-here)
   - [Relationship to project repositories](#relationship-to-project-repositories)
   - [Documentation site](#documentation-site)
