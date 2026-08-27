@@ -4,6 +4,16 @@ A community-maintained knowledge base for contributors working on our open-sourc
 
 The goal of this repository is to provide a shared, continuously evolving reference for technical knowledge that is useful across projects and should not need to be rediscovered by every contributor or project team.
 
+## Contents
+
+- [Knowledge Base for Data Science OSS](#knowledge-base-for-data-science-oss)
+  - [Contents](#contents)
+  - [What belongs here](#what-belongs-here)
+  - [Relationship to project repositories](#relationship-to-project-repositories)
+  - [Documentation site](#documentation-site)
+  - [Contributing](#contributing)
+  - [Status](#status)
+
 ## What belongs here
 
 The knowledge base may include:
